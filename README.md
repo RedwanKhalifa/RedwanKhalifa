@@ -14,8 +14,6 @@
 
 I'm a **Quality Engineer at Signifi Solutions Inc.** and a **Computer Engineering graduate** (BEng Honours, Toronto Metropolitan University, CEAB accredited, April 2026) with minors in Computer Science, Mathematics and Biology. I test, debug and validate hardware-software systems, with hands-on QA across functional, regression and compatibility testing, validation workflows and integration defect tracking.
 
-Earlier, as an **Avionics Engineer with MetRocketry**, I collaborated on a 4-board modular PCB system in KiCad/Altium and migrated firmware from Teensy 4.1 to 4.0.
-
 📍 **Toronto, Ontario** · 📜 **P.Eng pathway** (working toward professional licensure)
 
 > **Open to hardware, quality, energy, utilities, and firmware roles in the GTA.**
@@ -29,7 +27,8 @@ Earlier, as an **Avionics Engineer with MetRocketry**, I collaborated on a 4-boa
 | 🏆 | **Certified SOLIDWORKS Associate (CSWA)** | 3D CAD design certification |
 | 🤟 | **American Sign Language (ASL) Certificate** | Sign language communication |
 | 📡 | **Amateur Radio Operator Certificate (Basic)** | In progress |
-| ⚡ | **IEEE Member** | Professional affiliation |
+| ⚡ | **IEEE Member** (Institute of Electrical and Electronics Engineers) | Professional affiliation |
+| 🏛️ | **OSPE Member** (Ontario Society of Professional Engineers) | Professional affiliation |
 | 📜 | **P.Eng pathway** | Working toward professional licensure |
 
 ## 🛠️ Skills & Tools
@@ -74,6 +73,9 @@ Earlier, as an **Avionics Engineer with MetRocketry**, I collaborated on a 4-boa
 <div align="center">
 
 <img height="170" src="https://streak-stats.demolab.com/?user=RedwanKhalifa&hide_border=false&background=EEF2F9&ring=0F9D8F&fire=B7791F&currStreakLabel=0F766E&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A&stroke=7C9CFF&border=7C9CFF&border_radius=12" alt="Redwan's GitHub streak" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=RedwanKhalifa&hide=stars&hide_rank=true&hide_border=false&bg_color=EEF2F9&title_color=0F766E&text_color=24292F&border_color=7C9CFF&border_radius=12&icon_color=0F9D8F" alt="Redwan Khalifa's GitHub stats" />
+
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RedwanKhalifa&layout=compact&hide_border=false&bg_color=EEF2F9&title_color=0F766E&text_color=24292F&border_color=7C9CFF&border_radius=12" alt="Top languages" />
 
