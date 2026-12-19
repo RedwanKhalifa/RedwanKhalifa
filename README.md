@@ -6,6 +6,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-4FD1C5?style=for-the-badge&logo=googlechrome&logoColor=04101A)](https://redwankhalifa.github.io/Personal-Portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/redwan-khalifa/) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:redwan.khalifa1@gmail.com) [![X](https://img.shields.io/badge/X-1F2328?style=for-the-badge&logo=x&logoColor=white)](https://x.com/KhalifaRedwan) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Redwan.Khalifa1)
 
+
 </div>
 
 ## 👋 About Me
@@ -73,6 +74,7 @@ I'm a **Quality Engineer at Signifi Solutions Inc.** and a **Computer Engineerin
 <img height="170" src="https://streak-stats.demolab.com/?user=RedwanKhalifa&hide_border=false&background=EEF2F9&ring=0F9D8F&fire=B7791F&currStreakLabel=0F766E&sideLabels=24292F&currStreakNum=24292F&sideNums=24292F&dates=57606A&stroke=7C9CFF&border=7C9CFF&border_radius=12" alt="Redwan's GitHub streak" />
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=RedwanKhalifa&hide=stars&hide_rank=true&hide_border=false&bg_color=EEF2F9&title_color=0F766E&text_color=24292F&border_color=7C9CFF&border_radius=12&icon_color=0F9D8F" alt="Redwan Khalifa's GitHub stats" />
+
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RedwanKhalifa&layout=compact&hide_border=false&bg_color=EEF2F9&title_color=0F766E&text_color=24292F&border_color=7C9CFF&border_radius=12" alt="Top languages" />
 
